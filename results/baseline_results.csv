@@ -1,0 +1,4 @@
+Model,Paper acc,Val acc,Test acc,Train time (s)
+LogisticRegression,0.842,0.8621,0.8445,71.8
+RandomForest,0.873,0.8861,0.8735,5.0
+MLPClassifier,0.871,0.8854,0.8746,20.5
