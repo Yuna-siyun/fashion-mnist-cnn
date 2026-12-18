@@ -1,0 +1,5 @@
+Model,Paper acc,Test acc
+LogisticRegression,0.842,0.8445
+RandomForest,0.873,0.8735
+MLPClassifier,0.871,0.8746
+CNN v3 (ours),,0.9298

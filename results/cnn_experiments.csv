@@ -1,0 +1,5 @@
+Model,Params,Best val acc,Epochs run,Train time (s)
+CNN v1 (basic),225034,0.9073,12,48.1
+CNN v2 (+Dropout),225034,0.9197,21,90.4
+"CNN v3 (+BatchNorm, deeper)",469098,0.9403,20,600.3
+CNN v4 (+Augmentation),469098,0.9293,23,788.9
