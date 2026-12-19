@@ -1,6 +1,6 @@
 # Fashion-MNIST Image Classification with CNN
 
-**Student:** Siyun Yu (<2025015034>)
+**Student:** Siyun Yu (2025015034)
 **Course:** Machine Learning – Final Project
 
 ## Overview
